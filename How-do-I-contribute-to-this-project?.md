@@ -70,7 +70,7 @@ _to be added with image_
 
 ## How do I pull in changes to review a Pull Request?
 
-- Ensure your dev branch is up to date
+- Ensure your dev branch is up to date by following the directions in [How to make sure your local repo is up-to-date with the upstream repo](https://github.com/qpbuilds/qp-project/wiki/How-do-I-contribute-to-this-project%3F/_edit#how-to-make-sure-your-local-repo-is-up-to-date-with-the-upstream-repo)
 - Use the following commands:
 ```
 # Create a new branch locally and go to the branch
@@ -80,4 +80,11 @@ git checkout -b <their username>-<their feature branch name> dev
 git pull https://github.com/<their username>/dev.git <their feature branch-name>
 ```
 
+- Once their pull request is approved and closed, delete the branch you created
+```
+# Checkout your dev branch
+git checkout dev
 
+# Remove the branch
+git branch -D <their username>-<their feature branch name>
+```
