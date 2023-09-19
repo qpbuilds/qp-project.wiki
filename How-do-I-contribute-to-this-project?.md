@@ -68,4 +68,16 @@ git push origin <your feature branch>
 
 _to be added with image_
 
+## How do I pull in changes to review a Pull Request?
+
+- Ensure your dev branch is up to date
+- Use the following commands:
+```
+# Create a new branch locally and go to the branch
+git checkout -b <their username>-<their feature branch name> dev
+
+# Pull their changes to your new local branch
+git pull https://github.com/<their username>/dev.git <their feature branch-name>
+```
+
 
