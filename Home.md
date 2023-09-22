@@ -1,7 +1,7 @@
 Welcome to the qp-project wiki!
 
-## How to Contribute Doc
-- [How to Contribute](https://github.com/qpbuilds/qp-project/wiki/How-do-I-contribute-to-this-project%3F)
+## How to Contribute
+- Take a look at our [How to Contribute](https://github.com/qpbuilds/qp-project/wiki/How-do-I-contribute-to-this-project%3F) document to learn the workflow.
 
 ## API Doc
-- [API Documentation](https://github.com/qpbuilds/qp-project/wiki/API-Documentation)
+- You can find our [API Documentation here](https://github.com/qpbuilds/qp-project/wiki/API-Documentation).
