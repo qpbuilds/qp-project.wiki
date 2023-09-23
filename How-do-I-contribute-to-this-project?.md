@@ -22,6 +22,15 @@ git clone <your HTTPS link>
 git checkout -b <branch name>
 ```
 
+## How to set up your environment
+
+You'll need to create two files in the `qp-project` folder and add a few variables to set up your local development environment.
+- `.env`
+  - Add your MongoDB connection string ([instructions on finding the string here](https://www.mongodb.com/docs/manual/reference/connection-string/#find-your-connection-string)) you will also need to add the database name before any queries. See the following environment variable and connection string format `DATABASE_URL=mongodb+srv://<username>:<password>@<cluster>.<mongodb.net ip address>/<database>?<queries if you have them>`
+- `.env.local`
+  - You'll have to add `NEXT_PUBLIC_API_URI=http://localhost:3000/api` to fetch from the api locally.
+  - You'll also have to add `NEXTAUTH_SECRET=<secret you generate>` in order to use next-auth locally. You can generate the secret using the command `openssl rand -base64 32` in your git bash. 
+
 ## How to make sure your local repo is up-to-date with the upstream repo
 
 *Please do this before you create a pull request*
