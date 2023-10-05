@@ -36,8 +36,8 @@ You'll need to create two files in the `qp-project` folder and add a few variabl
 *Please do this before you create a pull request*
 
 ```
-# Set the upstream link with the HTTPS link of our project 
-repo git remote add upstream <original repo URL>   
+# Set the upstream link with the HTTPS link of our project repo 
+git remote add upstream <original repo URL>   
 
 # Verify the remote setup 
 git remote -v   
@@ -46,7 +46,7 @@ git remote -v
 git fetch 
 git merge upstream/main
 
-# Create feature branch
+# Create a feature branch
 git checkout -b <your feature branch>
 ```
 
