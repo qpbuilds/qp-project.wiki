@@ -86,7 +86,8 @@ _to be added with image_
 git checkout -b <their username>-<their feature branch name> dev
 
 # Pull their changes to your new local branch
-git pull https://github.com/<their username>/dev.git <their feature branch-name>
+git pull https://github.com/<their username>/qp-proje
+ct.git <their feature branch-name>
 ```
 
 - Once their pull request is approved and closed, delete the branch you created
